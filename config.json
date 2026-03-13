@@ -1,0 +1,23 @@
+{
+    "debug_mode": false,
+    "capture_region": {
+        "width": 600,
+        "height": 600
+    },
+    "color_thresholds": {
+        "red_needle": {
+            "lower_hsv": [0, 150, 150],
+            "upper_hsv": [10, 255, 255],
+            "lower_hsv2": [170, 150, 150],
+            "upper_hsv2": [180, 255, 255]
+        },
+        "white_zone": {
+            "lower_hsv": [0, 0, 200],
+            "upper_hsv": [180, 50, 255]
+        }
+    },
+    "timings": {
+        "press_and_release_delay": 0.003,
+        "reaction_time_padding": 0.02
+    }
+}
