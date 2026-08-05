@@ -1,0 +1,21 @@
+{
+    "debug_mode": false,
+    "qte_center_color": {
+        "lower": [0, 0, 200],
+        "upper": [180, 50, 255]
+    },
+    "qte_needle_color": {
+        "lower": [0, 150, 150],
+        "upper": [10, 255, 255],
+        "lower_alt": [170, 150, 150],
+        "upper_alt": [180, 255, 255]
+    },
+    "qte_target_color": {
+        "lower": [0, 0, 200],
+        "upper": [180, 50, 255]
+    },
+    "hotkeys": {
+        "toggle_bot": "caps lock",
+        "debug_mode": "f1"
+    }
+}
